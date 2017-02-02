@@ -10,8 +10,8 @@ You can use this project for instance cases which I described below:
 * Great Identity Control with ASP.NET Identity 2.0
 
 ## Idea
-Simply It's for managing the Crud operations of a database, and beside of that you can put you're specific Object in the database with all the details like the creator and all, also on the Front-End side(Which is not implemented yet) 
-you can see the objects and do the advanced search also, so basically this is an intermediary between the creator  and the investors all around the world.below you can see the database structure
+Simply It's for managing the Crud operations of a database, and beside of that, you can put you're specific product within database with all details like the creator, time stamp and all, also on the Front-End side(Which is not implemented yet) 
+you can see the products and do the advanced search also, so basically it's an intermediary between creator of  and the investors all around the world. below you can see the database structure
 ![Db Structure](http://3.1m.yt/VVm_Fn7.png)
 
 
