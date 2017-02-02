@@ -4,10 +4,10 @@ This project is an open source system for crud based admins,
 You can use this project for instance cases which I described below:
 
 * Responsive admin panel for crud base Systems
-* Fully Support Of any Language, Specially Rtl ones(You can use Ltr on ltr branch though )
-* Send & Receive Email verification for sign up and Forgot password feature.
-* Dynamically Role Based System
-* Great Identity Control with ASP.NET Identity 2.0
+* Fully support of any language, specially RTL ones(You can use LTR on LTR branch though )
+* Send & receive e-mail verification for sign up and forgot password feature.
+* Dynamically role based system
+* Great identity control with ASP.NET Identity 2.0
 
 ## Idea
 Simply It's for managing the Crud operations of a database, and beside of that, you can put you're specific product within database with all details like the creator, time stamp and all, also on the Front-End side(Which is not implemented yet) 
