@@ -45,16 +45,47 @@ We use dependency-injection as it is mainly suggested by MVC architecture, and a
 
 **For Dependency injection**: Autofac 
 ## Views
-For the view part we used fully responsive admin dashboard template built with Bootstrap 3.3.6 Framework, modern web technology HTML5 and CSS3.
+For the view part we used Flatlab, the fully responsive admin dashboard template built with Bootstrap 3.3.6 Framework, modern web technology HTML5 and CSS3.
 
-And for the Components we used the set great HTML5 library of the telerik(Kendo UI) with jquery.
+And for the Components we used the set of great HTML 5 library of the telerik(Kendo UI) with jquery.
+
+## Technologies for View
 
 **For View**: Kendo-UI, HTML5, JQuery, CSS3, java script
+#Unit-Testing
 
+After finishing up each layer we done an integration testing, also All the repositories had been tested. the framework for unit-testing is an open source framework for all .NET languages "nUnit".
+Besides we test all the database with some fake informations with faker library.
+## Technologies for Unit Tests
 **For Unit testing**: Nunit, Faker, FizzWare
 
 # Setting up the project
-All you have to do is to change the "connection string" with changing the properties of the variable in the root web.config:
+### Adding default Role
+With this seed code, we added a default role for Highest level of management with the code below, you can change it tho ;)
+
+         `if (!context.Roles.Any(r => r.Name == "SuperAdmin")){ 
+ 
+                var store = new RoleStore<ApplicationRole,int,ApplicationUserRole>(context); 
+
+                var manager = new RoleManager<ApplicationRole,int>(store); 
+
+                manager.Create(new ApplicationRole { Name = "SuperAdmin" ,BaseCoding=true,IsActive=true,Show=true}); 
+
+            }`
+### Adding default member and assign it to Role
+We must have at least one member to use, below you can see the seed code for adding this member:
+
+         `if (!context.Roles.Any(r => r.Name == "Member")){ 
+ 
+                var store = new RoleStore<ApplicationRole, int, ApplicationUserRole>(context);
+
+                var manager = new RoleManager<ApplicationRole, int>(store);
+
+                manager.Create(ApplicationRole { Name = "Member", BaseCoding = false, IsActive = false, Show = true });
+            }`
+
+You can see all of this codes in "Configuration.cs"
+At the end all you have to do is to change the "connection string" with changing the properties of the variable in the root web.config:
 
 `<connectionStrings>
     <add name="[Name Here]" connectionString="Data Source=[Address HERE];Initial Catalog=[Your Catalog HERE];Integrated Security=true" providerName="System.Data.SqlClient" />
