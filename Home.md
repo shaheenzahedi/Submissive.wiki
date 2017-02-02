@@ -2,6 +2,14 @@
 ## MVC ASP.NET Open Source Project
 This project is an open source system for crud based admins,
 You can use this Project For instance Cases that I described below
+
+* Responsive admin panel for crud base Systems
+* Fully Support Of any Language, Specially Rtl ones(You can use Ltr on ltr branch though )
+* Send & Receive Email verification
+* Forgot password feauture
+* Dynamically Role Based System
+* Great Identity Control with ASP.NET Identity 2.0
+
 ## Idea
 Simply It's for managing the Crud operations of a database, and beside of that you can put you're specific Object in the database with all the details like the creator and all, also on the Front-end side(Which is not implemented yet) 
 you can see the objects and do the advanced search also, so basically this is an intermediary between the creator  and the investors all around the world.below you can see the database structure
