@@ -5,8 +5,7 @@ You can use this Project For instance Cases that I described below
 
 * Responsive admin panel for crud base Systems
 * Fully Support Of any Language, Specially Rtl ones(You can use Ltr on ltr branch though )
-* Send & Receive Email verification
-* Forgot password feauture
+* Send & Receive Email verification for sign up and Forgot password feature.
 * Dynamically Role Based System
 * Great Identity Control with ASP.NET Identity 2.0
 
