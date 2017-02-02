@@ -87,9 +87,9 @@ We must have at least one member to use, below you can see the seed code for add
 You can see all of this codes in "Configuration.cs"
 At the end all you have to do is to change the "connection string" with changing the properties of the variable in the root web.config:
 
-`<connectionStrings>
-    <add name="[Name Here]" connectionString="Data Source=[Address HERE];Initial Catalog=[Your Catalog HERE];Integrated Security=true" providerName="System.Data.SqlClient" />
-  </connectionStrings>`
+      `<connectionStrings> 
+            <add name="[Name Here]" connectionString="Data Source=[Address HERE];Initial Catalog=[Your Catalog     HERE];Integrated Security=true" providerName="System.Data.SqlClient" /> 
+       </connectionStrings>`
 
 
 
