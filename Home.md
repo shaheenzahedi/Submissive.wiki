@@ -91,5 +91,8 @@ At the end all you have to do is to change the "connection string" with changing
             <add name="[Name Here]" connectionString="Data Source=[Address HERE];Initial Catalog=[Your Catalog     HERE];Integrated Security=true" providerName="System.Data.SqlClient" /> 
        </connectionStrings>`
 
+## Licence
+The content of this project is Open-Source, and the underlying source code used to format and display the content is licensed under the [MIT](http://opensource.org/licenses/mit-license.php) license.
+
 
 
